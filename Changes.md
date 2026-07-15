@@ -71,3 +71,5 @@ Added a premium controls panel:
 The project builds cleanly under Vite without compilation errors:
 * CSS layout variables used exclusively.
 * Component states are decoupled and easily testable by toggling `SIMULATE` in `src/mockApi.js`.
+
+// Done by Harshit Mohanta
